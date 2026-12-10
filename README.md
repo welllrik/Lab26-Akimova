@@ -42,3 +42,5 @@ WriteAllText создаёт файл, если его нет, или полно�
 ## Результат
 
 ![Результат программы]
+<img width="1297" height="565" alt="image" src="https://github.com/user-attachments/assets/a2b55b97-431d-4847-9869-d8751c297180" />
+
